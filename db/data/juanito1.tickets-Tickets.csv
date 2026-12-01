@@ -1,0 +1,9 @@
+ID;titulo;estado;prioridad;fecha
+00000001;Error al imprimir factura;A;1;2026-11-22
+00000002;Usuario sin acceso a VA01;P;2;2026-11-21
+00000003;Reporte de ventas lento;A;2;2026-11-20
+00000004;Falla en interfaz con banco;P;1;2026-11-19
+00000005;Cambio de formulario de pedido;C;3;2026-11-17
+00000006;Diferencia en saldo de inventario;A;1;2026-11-15
+00000007;Solicitud de nuevo campo en OC;C;3;2026-11-12
+00000008;Actualizar texto de mensaje;C;3;2026-11-08
