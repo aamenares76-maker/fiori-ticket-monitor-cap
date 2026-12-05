@@ -121,3 +121,11 @@ annotate service.Tickets with {
     ]
   };
 };
+// Reglas de edición
+annotate service.Tickets with {
+  ID        @readonly;      // lo asigna el sistema
+  titulo    @mandatory;
+  estado    @mandatory;
+  prioridad @mandatory;
+  fecha     @mandatory;
+};
